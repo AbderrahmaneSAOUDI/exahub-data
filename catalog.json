@@ -25,6 +25,11 @@
                       "id": "algorithms-and-data-structures",
                       "name": "Algorithms and Data Structures",
                       "exams": []
+                    },
+                    {
+                      "id": "analysis",
+                      "name": "Analysis",
+                      "exams": []
                     }
                   ]
                 },
