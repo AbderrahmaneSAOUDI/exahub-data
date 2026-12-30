@@ -30,6 +30,11 @@
                       "id": "analysis",
                       "name": "Analysis",
                       "exams": []
+                    },
+                    {
+                      "id": "structure-machine",
+                      "name": "Structure Machine",
+                      "exams": []
                     }
                   ]
                 },
