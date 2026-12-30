@@ -163,7 +163,18 @@
                     {
                       "id": "m2-mi-s1",
                       "name": "Advanced Computing",
-                      "exams": []
+                      "exams": [
+                        {
+                          "id": "m2-mi-s1-2026-2027-tp-lab-mini-project",
+                          "title": "Lab Mini Project",
+                          "academicYear": "2026-2027",
+                          "category": "TP",
+                          "pdfUrl": "https://raw.githubusercontent.com/AbderrahmaneSAOUDI/exahub-data/main/FST/MI/m2/s1/m2-mi-s1/m2-mi-s1-2026-2027-tp-lab-mini-project.pdf",
+                          "sizeKb": 238,
+                          "solutionUrl": null,
+                          "solutionSizeKb": null
+                        }
+                      ]
                     }
                   ]
                 },
