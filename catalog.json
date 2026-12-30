@@ -20,6 +20,11 @@
                       "id": "l1-mi-s1",
                       "name": "Algebra and Analysis",
                       "exams": []
+                    },
+                    {
+                      "id": "algorithms-and-data-structures",
+                      "name": "Algorithms and Data Structures",
+                      "exams": []
                     }
                   ]
                 },
