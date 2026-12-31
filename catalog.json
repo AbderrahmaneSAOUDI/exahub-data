@@ -208,6 +208,11 @@
       "id": "f-langue",
       "name": "كلية الأدب واللغاب",
       "departments": []
+    },
+    {
+      "id": "f-gestion",
+      "name": "كلية التسيير والعلوم الاقتصادية",
+      "departments": []
     }
   ]
 }
